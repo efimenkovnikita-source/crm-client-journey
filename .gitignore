@@ -1,0 +1,22 @@
+# Зависимости
+node_modules/
+.env
+__pycache__/
+*.pyc
+
+# Логи
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.bak
+
